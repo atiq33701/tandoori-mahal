@@ -1,0 +1,1 @@
+module.exports={content:['./app/**/*.{js,jsx}','./components/**/*.{js,jsx}'],theme:{extend:{colors:{ink:'#0a0908',coal:'#14110d',gold:{DEFAULT:'#c9a24b',light:'#e8cf8f',dark:'#9a7a2e'},cream:'#f5eedd',sand:'#e9dcc0',taupe:'#a89a83'},fontFamily:{serif:['Georgia','"Playfair Display"','serif'],sans:['Inter','system-ui','sans-serif']},maxWidth:{site:'1240px'}}},plugins:[]};
